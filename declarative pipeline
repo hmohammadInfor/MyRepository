@@ -5,21 +5,21 @@ pipeline {
         stage('Build') {
             steps {
                 // Run build commands
-                bat 'echo "Building project..."'
+                bat 'echo "Building project in the app..."'
             }
         }
         
         stage('Test') {
             steps {
                 // Run tests
-                bat 'echo "Running tests..."'
+                bat 'echo "Running tests in playwright..."'
             }
         }
         
         stage('Deploy') {
             steps {
                 // Deploy step (dummy for now)
-                bat 'echo "Deploying application..."'
+                bat 'echo "Deploying application in the Prod..."'
             }
         }
     }
